@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:06:53Z",
+ "generatedAt": "2026-12-09T03:31:23Z",
  "games": [
   {
    "logs": [
@@ -31,16 +31,6 @@
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575413"
     },
     {
-     "id": "youtube:j159EjOdmfw",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2026-12-03T22:33:33Z",
-     "title": "INARI: The Seven Daughters | Join the Playtest Now on Steam",
-     "summary": "#indiegame #inari #devolverdigital #new2026 Wishlist now and join the playtest: https://store.steampowered.com/app/3910680/INARI/ INARI: The…",
-     "url": "https://www.youtube.com/watch?v=j159EjOdmfw",
-     "thumbnail": "https://i3.ytimg.com/vi/j159EjOdmfw/hqdefault.jpg"
-    },
-    {
      "id": "steam:1850460853002979",
      "source": "steam",
      "kind": "announcement",
@@ -59,16 +49,6 @@
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702688154"
     },
     {
-     "id": "youtube:c_TJD15CVNw",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-11-04T13:19:57Z",
-     "title": "INARI - PLAYTEST THIS DECEMBER",
-     "summary": "Steam: https://store.steampowered.com/app/3910680/INARI/ Discord: https://discord.com/invite/8HwGTzKtMM",
-     "url": "https://www.youtube.com/shorts/c_TJD15CVNw",
-     "thumbnail": "https://i4.ytimg.com/vi/c_TJD15CVNw/hqdefault.jpg"
-    },
-    {
      "id": "steam:1845383656389004",
      "source": "steam",
      "kind": "announcement",
@@ -78,36 +58,6 @@
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656389004"
     },
     {
-     "id": "youtube:KMOQ_JcuN-0",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-08-13T11:52:49Z",
-     "title": "my indie game for 15 seconds",
-     "summary": "",
-     "url": "https://www.youtube.com/shorts/KMOQ_JcuN-0",
-     "thumbnail": "https://i4.ytimg.com/vi/KMOQ_JcuN-0/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:yLNVTcw3KD4",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-06-26T11:00:24Z",
-     "title": "DANGO",
-     "summary": "https://store.steampowered.com/app/3910680/INARI/",
-     "url": "https://www.youtube.com/shorts/yLNVTcw3KD4",
-     "thumbnail": "https://i2.ytimg.com/vi/yLNVTcw3KD4/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:L7A9eKwrCUk",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2026-02-15T11:00:42Z",
-     "title": "이나리 디렉터 Q&A",
-     "summary": "=====타임라인===== - 00:00 | 시작 - 00:29 | 이나리를 개발하며 어려웠던 점 - 01:26 | 이나리를 만들게 된 아이디어 - 02:27 | 이나리 이름의 의미 - 03:02 | 영향을 받은 매체 - 04:42 | 새로운 스킬이나…",
-     "url": "https://www.youtube.com/watch?v=L7A9eKwrCUk",
-     "thumbnail": "https://i1.ytimg.com/vi/L7A9eKwrCUk/hqdefault.jpg"
-    },
-    {
      "id": "steam:1821922921817926",
      "source": "steam",
      "kind": "announcement",
@@ -115,50 +65,16 @@
      "title": "Kickstarter Campaign & Steam Demo Information",
      "summary": "Hello, this is 1HP STUDIO. The INARI Kickstarter campaign is currently live. Along with the launch, a playable demo version has been release…",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921817926"
-    },
-    {
-     "id": "youtube:4WKMqY1EzE0",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-01-16T13:09:58Z",
-     "title": "#INARI",
-     "summary": "",
-     "url": "https://www.youtube.com/shorts/4WKMqY1EzE0",
-     "thumbnail": "https://i1.ytimg.com/vi/4WKMqY1EzE0/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:yqddi0oLea4",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2026-01-07T13:48:15Z",
-     "title": "INARI - Official Demo Trailer",
-     "summary": "Follow us on Kickstarter : https://www.kickstarter.com/projects/1hpstudio/inari Wishlist on Steam : https://store.steampowered.com/app/39106…",
-     "url": "https://www.youtube.com/watch?v=yqddi0oLea4",
-     "thumbnail": "https://i2.ytimg.com/vi/yqddi0oLea4/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:eKfpsEsfEYI",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2025-12-23T14:51:40Z",
-     "title": "INARI - Kickstarter pre-launch page is now live.",
-     "summary": "📢Kickstarter : https://www.kickstarter.com/projects/1hpstudio/inari 📢Discord : https://discord.gg/qMdyn5ud",
-     "url": "https://www.youtube.com/watch?v=eKfpsEsfEYI",
-     "thumbnail": "https://i2.ytimg.com/vi/eKfpsEsfEYI/hqdefault.jpg"
     }
    ],
    "sources": {
     "steam": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
+     "lastChecked": "2026-12-09T03:31:23Z",
+     "lastSuccess": "2026-12-09T03:31:23Z"
     },
     "steamNews": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
-    },
-    "youtube": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
+     "lastChecked": "2026-12-09T03:31:23Z",
+     "lastSuccess": "2026-12-09T03:31:23Z"
     }
    },
    "meta": {
@@ -178,11 +94,8 @@
      "releaseDate": null
     }
    },
-   "cache": {
-    "https://www.youtube.com/@1HPSTUDIO_Official": "UCSPr_yNZRdKVJkHSuL-ax7w"
-   },
    "id": "steam-3910680",
-   "lastChecked": "2026-12-09T03:06:53Z",
+   "lastChecked": "2026-12-09T03:31:23Z",
    "links": [
     {
      "type": "steam",
@@ -345,170 +258,16 @@
      "title": "Beta Patch Notes - v0.108.0",
      "summary": "For all you beta testers who have been chomping at the bit for a new patch to chew on... here it is! Today's beta patch brings a ton of fixe…",
      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165569491"
-    },
-    {
-     "id": "youtube:Uk3pSrVfEcI",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-03-05T18:04:58Z",
-     "title": "Slay the Spire 2 is out NOW in Early Access!!",
-     "summary": "New characters, enemies, environments, a co-op mode & more await you in this sequel to the iconic roguelike deckbuilder. Join the journey no…",
-     "url": "https://www.youtube.com/shorts/Uk3pSrVfEcI",
-     "thumbnail": "https://i2.ytimg.com/vi/Uk3pSrVfEcI/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:VquqpjLPjWo",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2026-02-28T18:18:29Z",
-     "title": "the Defect is ALIVE and back for Slay the Spire 2!!",
-     "summary": "in case you haven’t heard… THE DEFECT IS ALIIIIVE!! ⚡️ the shot of that corrupted automaton was definitely not bait and the community manage…",
-     "url": "https://www.youtube.com/shorts/VquqpjLPjWo",
-     "thumbnail": "https://i3.ytimg.com/vi/VquqpjLPjWo/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:PW22jwFNxU8",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2026-02-19T20:05:06Z",
-     "title": "Slay the Spire 2 - Early Access Trailer",
-     "summary": "The Spire awakens once more in Steam Early Access on March 5, 2026! ⚔️ New characters, enemies, environments & more await you in Slay the Sp…",
-     "url": "https://www.youtube.com/watch?v=PW22jwFNxU8",
-     "thumbnail": "https://i1.ytimg.com/vi/PW22jwFNxU8/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:6lG32qeAn4w",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-09-18T23:13:50Z",
-     "title": "Slay the Spire 2 release date update!",
-     "summary": "ICYMI: Slay the Spire 2’s release window has been changed 👀 #slaythespire #slaythespire2 #indiegame #roguelike #deckbuilder",
-     "url": "https://www.youtube.com/shorts/6lG32qeAn4w",
-     "thumbnail": "https://i3.ytimg.com/vi/6lG32qeAn4w/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:i1wOll5Rl9M",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-07-04T01:21:34Z",
-     "title": "Makeship Snecko plushie pre-orders end soon!",
-     "summary": "HAPPY YEAR OF THE SNECKO, SLAYERS 🐍👁️ if you want your very own limited edition CHONKY Snecko plush from Makeship, you still have until July…",
-     "url": "https://www.youtube.com/shorts/i1wOll5Rl9M",
-     "thumbnail": "https://i2.ytimg.com/vi/i1wOll5Rl9M/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:s36RhmbPN7w",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-05-07T17:33:44Z",
-     "title": "don’t mess with the Slay the Spire 2 gang 💪",
-     "summary": "#slaythespire2 character lineup looking STACKED 🔥 #indiegame #roguelike #sts2",
-     "url": "https://www.youtube.com/shorts/s36RhmbPN7w",
-     "thumbnail": "https://i4.ytimg.com/vi/s36RhmbPN7w/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:1DPIwWEBrlI",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-04-18T23:05:29Z",
-     "title": "Testing out Slay the Spire 2’s new map drawing feature 👀",
-     "summary": "tell me this is not the first thing you’ll be drawing when you open the map in #slaythespire2 #slaythespire #indiegame #gamedev",
-     "url": "https://www.youtube.com/shorts/1DPIwWEBrlI",
-     "thumbnail": "https://i2.ytimg.com/vi/1DPIwWEBrlI/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:xAyf0JPzq9s",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-04-10T00:28:43Z",
-     "title": "The Slay the Spire team (and Neow!) went to Japan??? 🐳🗼",
-     "summary": "maybe this should become a series… Neow Around The World 🌎 it’s what she deserves #slaythespire #slaythespire2 #indiegamedev",
-     "url": "https://www.youtube.com/shorts/xAyf0JPzq9s",
-     "thumbnail": "https://i1.ytimg.com/vi/xAyf0JPzq9s/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:IFXbuaVvLMI",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-03-25T00:34:02Z",
-     "title": "ironchad 🔥😩💦",
-     "summary": "the CM is on vacation rn but take this ironchad fancam in the meantime 🔥💦 #slaythespire #slaythespire2 #ironclad",
-     "url": "https://www.youtube.com/shorts/IFXbuaVvLMI",
-     "thumbnail": "https://i2.ytimg.com/vi/IFXbuaVvLMI/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:V-7Pszel9-o",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-03-13T02:03:36Z",
-     "title": "is the Defect coming back for Slay the Spire 2??",
-     "summary": "let our boy rest omg 😩 #slaythespire #slaythespire2 #indiegames",
-     "url": "https://www.youtube.com/shorts/V-7Pszel9-o",
-     "thumbnail": "https://i3.ytimg.com/vi/V-7Pszel9-o/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:Yr7ORY0uRY4",
-     "source": "youtube",
-     "kind": "shorts",
-     "date": "2025-03-04T22:24:01Z",
-     "title": "we are Mega Crit Games aka the Slay the Spire devs 👋",
-     "summary": "hey! we’re Mega Crit Games and we’re posting shorts now!! go wishlist #SlaytheSpire2 on Steam 😎 (coming Soon™️) #roguelike #indiegame #slayt…",
-     "url": "https://www.youtube.com/shorts/Yr7ORY0uRY4",
-     "thumbnail": "https://i2.ytimg.com/vi/Yr7ORY0uRY4/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:ttVtllHkb4E",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2024-12-13T00:37:59Z",
-     "title": "Slay the Spire 2 - Official Gameplay Trailer",
-     "summary": "Take a look at the first gameplay trailer for Slay the Spire 2, the sequel to the original, iconic roguelike deckbuilder–as revealed at The…",
-     "url": "https://www.youtube.com/watch?v=ttVtllHkb4E",
-     "thumbnail": "https://i1.ytimg.com/vi/ttVtllHkb4E/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:krDFltgjLtE",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2024-04-10T17:04:22Z",
-     "title": "Slay the Spire 2 - Reveal Trailer",
-     "summary": "Civilization has waited 1,000 years for the Spire to reopen its doors... Return to the Spire and face friends and foes in Slay the Spire 2.…",
-     "url": "https://www.youtube.com/watch?v=krDFltgjLtE",
-     "thumbnail": "https://i4.ytimg.com/vi/krDFltgjLtE/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:UmrEhI1SE9s",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2023-12-04T21:42:22Z",
-     "title": "Slay the Spire Yule Log Fireplace - Crackling Rest Site Sounds + Festive Soundtrack",
-     "summary": "Mega Crit-mas and a happy New Year, Slayers! This holiday season you can curl up like a louse with your favorite roguelike deckbuilder while…",
-     "url": "https://www.youtube.com/watch?v=UmrEhI1SE9s",
-     "thumbnail": "https://i2.ytimg.com/vi/UmrEhI1SE9s/hqdefault.jpg"
-    },
-    {
-     "id": "youtube:9SZUtyYSOjQ",
-     "source": "youtube",
-     "kind": "video",
-     "date": "2019-01-23T01:31:44Z",
-     "title": "Slay the Spire - Official Launch Trailer",
-     "summary": "Slay the Spire. Now out of Early Access on PC! Steam Page: http://store.steampowered.com/app/646570/Slay_the_Spire/ Website: https://megacri…",
-     "url": "https://www.youtube.com/watch?v=9SZUtyYSOjQ",
-     "thumbnail": "https://i2.ytimg.com/vi/9SZUtyYSOjQ/hqdefault.jpg"
     }
    ],
    "sources": {
     "steam": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
+     "lastChecked": "2026-12-09T03:31:23Z",
+     "lastSuccess": "2026-12-09T03:31:23Z"
     },
     "steamNews": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
-    },
-    "youtube": {
-     "lastChecked": "2026-12-09T03:06:53Z",
-     "lastSuccess": "2026-12-09T03:06:53Z"
+     "lastChecked": "2026-12-09T03:31:23Z",
+     "lastSuccess": "2026-12-09T03:31:23Z"
     }
    },
    "meta": {
@@ -527,11 +286,8 @@
      "releaseDate": "2026-03-05"
     }
    },
-   "cache": {
-    "https://www.youtube.com/@MegaCrit": "UCEFMIvLMz1cwKhB9GD_hAWw"
-   },
    "id": "steam-2868840",
-   "lastChecked": "2026-12-09T03:06:53Z",
+   "lastChecked": "2026-12-09T03:31:23Z",
    "links": [
     {
      "type": "steam",
@@ -633,7 +389,6 @@
      "releaseDate": "2026-12-08"
     }
    },
-   "cache": {},
    "id": "steam-4150720",
    "lastChecked": "2026-12-09T03:00:39Z",
    "links": [

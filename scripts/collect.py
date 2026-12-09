@@ -40,13 +40,6 @@ STATUSES = (IN_DEV, UPCOMING, EARLY_ACCESS, RELEASED)
 META_PRIORITY = ("steam", "indiegames", "itch")
 META_FIELDS = ("name", "description", "cover", "genres", "developers")
 
-ATOM = {
-    "a": "http://www.w3.org/2005/Atom",
-    "yt": "http://www.youtube.com/xml/schemas/2015",
-    "media": "http://search.yahoo.com/mrss/",
-}
-
-
 # ---- 공통 도구 ----
 _last_request = [0.0]
 
@@ -108,9 +101,7 @@ def classify_link(url):
     elif host.endswith(".itch.io") and parts:
         link.update(type="itch", url=f"https://{host}/{parts[0]}")
     elif host in ("youtube.com", "m.youtube.com") and parts:
-        link.update(type="youtube")
-        if parts[0] == "channel" and len(parts) > 1:
-            link["channelId"] = parts[1]
+        link["type"] = "youtube"
     elif host in ("discord.gg", "discord.com"):
         link["type"] = "discord"
     elif host.endswith("onstove.com"):
@@ -198,46 +189,6 @@ def fetch_steam_logs(appid):
         f"?appid={appid}&count={STEAM_NEWS_COUNT}"
     )
     return steam_news_to_logs(json.loads(fetch(url))["appnews"]["newsitems"])
-
-
-# ---- 유튜브 ----
-def resolve_channel_id(channel_url):
-    page = fetch(channel_url)
-    match = re.search(
-        r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page
-    )
-    if not match:
-        raise ValueError("유튜브 채널 ID를 찾지 못함")
-    return match.group(1)
-
-
-def youtube_feed_to_logs(feed_xml):
-    logs = []
-    for entry in ET.fromstring(feed_xml).findall("a:entry", ATOM):
-        link = entry.find("a:link[@rel='alternate']", ATOM).get("href")
-        thumbnail = entry.find("media:group/media:thumbnail", ATOM)
-        published = datetime.fromisoformat(entry.findtext("a:published", namespaces=ATOM))
-        logs.append({
-            "id": f"youtube:{entry.findtext('yt:videoId', namespaces=ATOM)}",
-            "source": "youtube",
-            "kind": "shorts" if "/shorts/" in link else "video",
-            "date": iso_utc(published),
-            "title": clean_text(entry.findtext("a:title", namespaces=ATOM)),
-            "summary": summarize(entry.findtext("media:group/media:description", namespaces=ATOM)),
-            "url": link,
-            "thumbnail": thumbnail.get("url") if thumbnail is not None else None,
-        })
-    return logs
-
-
-def fetch_youtube_logs(link, cache):
-    """채널 ID는 한 번 찾아 cache에 저장해 두고 다시 쓴다."""
-    channel_id = link.get("channelId") or cache.get(link["url"])
-    if not channel_id:
-        channel_id = resolve_channel_id(link["url"])
-        cache[link["url"]] = channel_id
-    feed = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}")
-    return youtube_feed_to_logs(feed)
 
 
 # ---- itch.io ----
@@ -335,8 +286,6 @@ def collect_sources(game, links, now):
         elif kind == "itch":
             run_source(game, "itch", now, lambda: save_meta("itch", fetch_itch_meta, link["url"]))
             run_source(game, "itchDevlog", now, lambda: add_logs(fetch_itch_logs, link["url"]))
-        elif kind == "youtube":
-            run_source(game, "youtube", now, lambda: add_logs(fetch_youtube_logs, link, game["cache"]))
 
 
 def decide_status(entry, game, links):
@@ -372,7 +321,7 @@ def add_release_log(game, links, now):
 
 
 def collect_game(entry, previous, now):
-    game = previous or {"logs": [], "sources": {}, "meta": {}, "cache": {}}
+    game = previous or {"logs": [], "sources": {}, "meta": {}}
     game["id"] = derive_game_id(entry)
     # 마지막 수집에 실패한 소스가 있으면 보관함 게임도 한 번 더 수집한다.
     has_error = any(state.get("error") for state in game["sources"].values())

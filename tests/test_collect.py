@@ -29,8 +29,6 @@ class LinkTest(unittest.TestCase):
         self.assertEqual(collect.classify_link("https://store.steampowered.com/app/4150720/")["appid"], "4150720")
         itch = collect.classify_link("https://evertides.itch.io/when-twilight-strikes/devlog/1")
         self.assertEqual(itch["url"], "https://evertides.itch.io/when-twilight-strikes")
-        channel = collect.classify_link("https://www.youtube.com/channel/UChmZ6QbxgHlmX3ISIHxIpQQ")
-        self.assertEqual(channel["channelId"], "UChmZ6QbxgHlmX3ISIHxIpQQ")
 
     def test_game_id(self):
         entry = {"links": ["https://store.steampowered.com/app/4150720/"]}
