@@ -40,7 +40,12 @@ th { background: #f0f2f4; text-align: left; font-weight: 700; }
 th, td { border: 1px solid #d0d7de; padding: 1.6mm 2.2mm; vertical-align: top; }
 tr { break-inside: avoid; }
 .label { font-weight: 700; margin: 4mm 0 1mm; break-after: avoid; }
-.note { color: #656d76; font-size: 9pt; }
+pre { font-family: Consolas, "Malgun Gothic", monospace; font-size: 8pt; line-height: 1.5; background: #f6f8fa;
+      border: 1px solid #d0d7de; border-radius: 3px; padding: 2.5mm 3mm; margin: 1mm 0 4mm;
+      white-space: pre-wrap; break-inside: avoid; }
+figure { margin: 2mm 0 4mm; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 190mm; }
+.pagebreak { break-after: page; }
 """
 
 
@@ -79,6 +84,17 @@ def markdown_to_html(markdown):
     while index < len(lines):
         line = lines[index]
         if not line.strip():
+            index += 1
+        elif line.startswith("```"):
+            block, index = take_while(lines, index + 1, lambda text: not text.startswith("```"))
+            out.append("<pre>" + html.escape("\n".join(block), quote=False) + "</pre>")
+            index += 1
+        elif line.strip() == "---":
+            out.append('<div class="pagebreak"></div>')
+            index += 1
+        elif line.startswith("!["):
+            alt, path = re.fullmatch(r"!\[([^\]]*)\]\(([^)]+)\)", line.strip()).groups()
+            out.append(f'<figure><img src="{(ROOT / path).as_uri()}" alt="{html.escape(alt)}"></figure>')
             index += 1
         elif line.startswith("#"):
             level = len(line) - len(line.lstrip("#"))

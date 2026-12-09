@@ -1,0 +1,168 @@
+"""PRD에 넣는 화면 그림(와이어프레임) 3장을 SVG로 만든다.
+
+실행: python scripts/build_wireframes.py
+결과는 docs/wireframes/ 아래에 생긴다. 색과 디자인이 아니라 배치만 보여주는 그림이다.
+"""
+from pathlib import Path
+
+OUTPUT = Path(__file__).resolve().parent.parent / "docs" / "wireframes"
+WIDTH = 760
+LINE, FILL, TEXT, MUTED, ACCENT, NEW = "#57606a", "#f6f8fa", "#1f2328", "#656d76", "#0550ae", "#ddf4ff"
+FONT = "'Malgun Gothic','Apple SD Gothic Neo',sans-serif"
+
+
+def rect(x, y, w, h, fill=FILL, stroke=LINE, rx=4):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}"/>'
+
+
+def text(x, y, content, size=12, color=TEXT, bold=False, anchor="start"):
+    weight = ' font-weight="700"' if bold else ""
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}"{weight} text-anchor="{anchor}">{content}</text>'
+
+
+def chip(x, y, w, label, active=False):
+    fill, color = (TEXT, "#ffffff") if active else ("#ffffff", TEXT)
+    return rect(x, y, w, 22, fill=fill, rx=11) + text(x + w / 2, y + 15, label, 11, color, anchor="middle")
+
+
+def button(x, y, w, label, h=26, strong=False):
+    fill, color = (ACCENT, "#ffffff") if strong else ("#ffffff", TEXT)
+    return rect(x, y, w, h, fill=fill) + text(x + w / 2, y + h / 2 + 4, label, 11, color, bold=strong, anchor="middle")
+
+
+def picture(x, y, w, h, label):
+    cross = f'<path d="M{x} {y} L{x + w} {y + h} M{x + w} {y} L{x} {y + h}" stroke="#afb8c1"/>'
+    return rect(x, y, w, h, fill="#d0d7de", rx=2) + cross + text(x + w / 2, y + h / 2 + 4, label, 11, MUTED, anchor="middle")
+
+
+def callout(x, y, number):
+    return f'<circle cx="{x}" cy="{y}" r="9" fill="{ACCENT}"/>' + text(x, y + 4, number, 11, "#ffffff", bold=True, anchor="middle")
+
+
+def top_bar(active, follow_count=3):
+    tabs = [("발견", 130), (f"타임라인 ({follow_count})", 190), ("내 목록", 290)]
+    parts = [text(20, 28, "IndieLog", 15, bold=True)]
+    for label, x in tabs:
+        on = label.startswith(active)
+        parts.append(text(x, 28, label, 12, TEXT if on else MUTED, bold=on))
+        if on:
+            parts.append(f'<path d="M{x} 36 h{len(label) * 11}" stroke="{TEXT}" stroke-width="2"/>')
+    parts.append(text(740, 28, "마지막 수집 12월 9일 06:00", 10, MUTED, anchor="end"))
+    parts.append(f'<path d="M0 44 H{WIDTH}" stroke="{LINE}"/>')
+    return "".join(parts)
+
+
+def frame(height, body):
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" '
+        f'height="{height}" font-family="{FONT}">'
+        + rect(0.5, 0.5, WIDTH - 1, height - 1, fill="#ffffff", rx=8) + body + "</svg>"
+    )
+
+
+def card(x, y, name, is_new, following):
+    parts = [rect(x, y, 226, 300, fill="#ffffff"), picture(x + 1, y + 1, 224, 126, "스크린샷")]
+    if is_new:
+        parts.append(rect(x + 8, y + 8, 62, 18, fill=NEW, stroke=ACCENT, rx=9))
+        parts.append(text(x + 39, y + 21, "새로 올라옴", 10, ACCENT, bold=True, anchor="middle"))
+    parts += [
+        text(x + 12, y + 150, name, 13, bold=True),
+        text(x + 12, y + 170, "소개 첫 줄이 여기에 들어갑니다", 11, MUTED),
+        text(x + 12, y + 186, "둘째 줄까지만 보이고 넘치면 …", 11, MUTED),
+        chip(x + 12, y + 198, 44, "액션"), chip(x + 60, y + 198, 58, "어드벤처"),
+        rect(x + 12, y + 230, 58, 18, fill="#fff8c5", stroke="#9a6700", rx=3),
+        text(x + 41, y + 243, "출시 예정", 10, "#7d4e00", anchor="middle"),
+        text(x + 78, y + 243, "2027년 3월 5일", 11),
+        text(x + 12, y + 262, "비버롹스 2026 · Steam 찜 순위", 10, MUTED),
+        button(x + 12, y + 270, 98, "★ 팔로우 중" if following else "☆ 팔로우", 22, strong=following),
+        button(x + 116, y + 270, 98, "✕ 숨기기", 22),
+    ]
+    return "".join(parts)
+
+
+def discover():
+    columns = (20, 267, 514)
+    parts = [
+        top_bar("발견"),
+        rect(20, 58, 180, 26, fill="#ffffff"), text(30, 75, "이름·개발사 검색", 11, MUTED),
+        text(214, 75, "소스", 11, MUTED), chip(244, 60, 92, "비버롹스 2026", True), chip(342, 60, 92, "Steam 찜 순위", True),
+        text(448, 75, "상태", 11, MUTED), chip(478, 60, 62, "출시 예정", True), chip(546, 60, 72, "얼리 액세스", True),
+        chip(624, 60, 54, "제작 중", True),
+        rect(20, 98, 720, 30, fill=NEW, stroke=ACCENT),
+        text(34, 117, "새로 올라온 게임 12개", 12, bold=True), text(176, 117, "새 게임만 보기", 11, ACCENT),
+        text(270, 117, "모두 확인", 11, ACCENT), text(726, 117, "정렬: 최근 올라온 순 ▾", 11, anchor="end"),
+        card(columns[0], 142, "게임 이름 A", True, False), card(columns[1], 142, "게임 이름 B", True, True),
+        card(columns[2], 142, "게임 이름 C", False, False),
+    ]
+    parts += [picture(x + 1, 457, 224, 126, "스크린샷") + rect(x, 456, 226, 143, fill="none") for x in columns]
+    parts += [callout(118, 24, "1"), callout(214, 54, "2"), callout(20, 98, "3"), callout(246, 142, "4"),
+              callout(20, 385, "5"), callout(20, 423, "6")]
+    return frame(600, "".join(parts))
+
+
+def detail():
+    parts = [
+        top_bar("발견"), text(20, 66, "← 발견으로", 11, ACCENT),
+        picture(20, 80, 460, 259, "스크린샷 (큰 그림, 좌우로 넘김)"),
+        text(34, 214, "‹", 26, "#ffffff", bold=True), text(456, 214, "›", 26, "#ffffff", bold=True),
+        picture(20, 347, 86, 48, "▶ 트레일러"),
+    ]
+    parts += [picture(20 + 94 * i, 347, 86, 48, f"{i}") for i in range(1, 5)]
+    parts += [
+        text(500, 100, "게임 이름", 18, bold=True), text(500, 122, "개발사 이름", 11, MUTED),
+        rect(500, 134, 58, 18, fill="#fff8c5", stroke="#9a6700", rx=3), text(529, 147, "출시 예정", 10, "#7d4e00", anchor="middle"),
+        text(566, 147, "2027년 3월 5일", 11),
+        text(500, 174, "비버롹스 2026 · Steam 찜 순위", 10, MUTED),
+        button(500, 188, 240, "★ 팔로우 중", 34, strong=True), button(500, 228, 240, "✕ 숨기기", 24),
+        chip(500, 266, 44, "액션"), chip(548, 266, 58, "어드벤처"), chip(610, 266, 44, "인디"),
+        text(500, 310, "바로가기", 11, MUTED), button(500, 318, 240, "Steam 상점 ↗"), button(500, 348, 240, "공식 사이트 ↗"),
+        button(500, 378, 240, "비버롹스 온라인 전시관 ↗"),
+        text(20, 428, "소개", 13, bold=True),
+        text(20, 448, "Steam의 짧은 소개 전문이 여기에 들어갑니다. 줄이지 않고 전부 보여줍니다.", 11, MUTED),
+        f'<path d="M20 466 H740" stroke="#d0d7de"/>', text(20, 490, "소식", 13, bold=True),
+        text(60, 490, "개발자 공지 7건 · 마지막 확인 12월 9일 06:00", 10, MUTED),
+    ]
+    rows = [("12월 7일", "플레이테스트 핫픽스 0.3.1"), ("12월 3일", "작은 원룸에서 세계로: 개발 이야기"), ("12월 1일", "플레이테스트 미리보기 #2")]
+    for index, (date, title) in enumerate(rows):
+        y = 516 + index * 40
+        parts += [text(20, y, date, 11, MUTED), text(90, y, title, 12, bold=True),
+                  text(90, y + 16, "공지 앞부분 140자 요약이 한 줄로 들어갑니다 …", 10, MUTED), text(740, y, "원문 ↗", 11, ACCENT, anchor="end")]
+    parts += [callout(20, 80, "1"), callout(20, 347, "2"), callout(500, 188, "3"), callout(500, 318, "4"), callout(20, 478, "5")]
+    return frame(640, "".join(parts))
+
+
+def timeline():
+    parts = [top_bar("타임라인"), text(20, 70, "팔로우한 게임 3개의 소식", 13, bold=True),
+             text(740, 70, "최신이 위", 10, MUTED, anchor="end")]
+    rows = [
+        ("12월 9일", "게임 이름 B", "출시일 확정", "출시일이 2027년 3월 5일로 정해졌습니다", ""),
+        ("12월 7일", "게임 이름 A", "개발자 공지", "플레이테스트 핫픽스 0.3.1", "공지 앞부분 140자 요약 …"),
+        ("12월 3일", "게임 이름 A", "개발자 공지", "작은 원룸에서 세계로: 개발 이야기", "공지 앞부분 140자 요약 …"),
+        ("12월 1일", "게임 이름 C", "출시됨", "정식 출시되었습니다. 보관함으로 옮겼습니다", ""),
+        ("11월 26일", "게임 이름 B", "개발자 공지", "베타 패치 노트 v0.114", "공지 앞부분 140자 요약 …"),
+    ]
+    for index, (date, game, kind, title, summary) in enumerate(rows):
+        y = 90 + index * 66
+        parts += [
+            rect(20, y, 720, 56, fill="#ffffff"), picture(28, y + 8, 71, 40, "표지"),
+            text(110, y + 20, game, 12, bold=True),
+            rect(110 + len(game) * 11 + 10, y + 8, 68, 16, fill=FILL, rx=3),
+            text(110 + len(game) * 11 + 44, y + 20, kind, 10, MUTED, anchor="middle"),
+            text(110, y + 37, title, 12), text(110, y + 51, summary, 10, MUTED),
+            text(728, y + 20, date, 10, MUTED, anchor="end"),
+        ]
+        if summary:
+            parts.append(text(728, y + 45, "원문 ↗", 11, ACCENT, anchor="end"))
+    parts += [button(320, 426, 120, "더 보기"), callout(20, 90, "1"), callout(266, 106, "2"), callout(684, 197, "3")]
+    return frame(470, "".join(parts))
+
+
+def main():
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    for name, build in (("discover", discover), ("detail", detail), ("timeline", timeline)):
+        (OUTPUT / f"{name}.svg").write_text(build(), encoding="utf-8")
+        print(f"만들었습니다: {name}.svg")
+
+
+if __name__ == "__main__":
+    main()
