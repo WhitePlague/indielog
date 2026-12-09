@@ -1,6 +1,402 @@
 {
- "generatedAt": "2026-12-09T03:00:41Z",
+ "generatedAt": "2026-12-09T03:02:56Z",
  "games": [
+  {
+   "logs": [
+    {
+     "id": "steam:1851095567587021",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-07T11:27:43Z",
+     "title": "INARI Playtest Hotfix 0.3.1",
+     "summary": "INARI Playtest Hotfix 0.3.1 Patch goal: We’ve made it easier for players to react to threats while keeping the tension and the fun of figuri…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587021"
+    },
+    {
+     "id": "steam:1851095567586317",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-07T06:49:03Z",
+     "title": "The official INARI Fan Art Contest is now open!",
+     "summary": "To celebrate the INARI public playtest, we’re holding our first official fan art contest! Show us the world and characters of INARI in your…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567586317"
+    },
+    {
+     "id": "steam:1851095567575413",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-03T22:33:39Z",
+     "title": "From a Tiny Apartment to the World: The Journey of INARI",
+     "summary": "Hey everyone! We're 1HP STUDIO. Today is a very special day for us. We're thrilled to officially announce that INARI: The Seven Daughters is…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575413"
+    },
+    {
+     "id": "youtube:j159EjOdmfw",
+     "source": "youtube",
+     "kind": "video",
+     "date": "2026-12-03T22:33:33Z",
+     "title": "INARI: The Seven Daughters | Join the Playtest Now on Steam",
+     "summary": "#indiegame #inari #devolverdigital #new2026 Wishlist now and join the playtest: https://store.steampowered.com/app/3910680/INARI/ INARI: The…",
+     "url": "https://www.youtube.com/watch?v=j159EjOdmfw",
+     "thumbnail": "https://i3.ytimg.com/vi/j159EjOdmfw/hqdefault.jpg"
+    },
+    {
+     "id": "steam:1850460853002979",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-01T11:17:39Z",
+     "title": "Playtest Preview #2: Soul Recovery & Explosive Kunai",
+     "summary": "Hello everyone! This is Yeoil, the director of INARI. We're back with our final dev update before the upcoming Playtest! (We're keeping the…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002979"
+    },
+    {
+     "id": "steam:1849458702688154",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-16T04:07:03Z",
+     "title": "Playtest Preview #1: Perfect Dodge & Assassination",
+     "summary": "Hi everyone, Yeoil here, director of INARI! We're just a few weeks away from the playtest. We've put a lot into this one, so we'll be using…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702688154"
+    },
+    {
+     "id": "youtube:c_TJD15CVNw",
+     "source": "youtube",
+     "kind": "shorts",
+     "date": "2026-11-04T13:19:57Z",
+     "title": "INARI - PLAYTEST THIS DECEMBER",
+     "summary": "Steam: https://store.steampowered.com/app/3910680/INARI/ Discord: https://discord.com/invite/8HwGTzKtMM",
+     "url": "https://www.youtube.com/shorts/c_TJD15CVNw",
+     "thumbnail": "https://i4.ytimg.com/vi/c_TJD15CVNw/hqdefault.jpg"
+    },
+    {
+     "id": "steam:1845383656389004",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-10-03T11:54:08Z",
+     "title": "To All 150,000+ of You",
+     "summary": "Since INARI's Steam page went live, more than 150,000 of you have added it to your wishlists. Some days, it's still hard to believe that so…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656389004"
+    },
+    {
+     "id": "youtube:KMOQ_JcuN-0",
+     "source": "youtube",
+     "kind": "shorts",
+     "date": "2026-08-13T11:52:49Z",
+     "title": "my indie game for 15 seconds",
+     "summary": "",
+     "url": "https://www.youtube.com/shorts/KMOQ_JcuN-0",
+     "thumbnail": "https://i4.ytimg.com/vi/KMOQ_JcuN-0/hqdefault.jpg"
+    },
+    {
+     "id": "youtube:yLNVTcw3KD4",
+     "source": "youtube",
+     "kind": "shorts",
+     "date": "2026-06-26T11:00:24Z",
+     "title": "DANGO",
+     "summary": "https://store.steampowered.com/app/3910680/INARI/",
+     "url": "https://www.youtube.com/shorts/yLNVTcw3KD4",
+     "thumbnail": "https://i2.ytimg.com/vi/yLNVTcw3KD4/hqdefault.jpg"
+    },
+    {
+     "id": "youtube:L7A9eKwrCUk",
+     "source": "youtube",
+     "kind": "video",
+     "date": "2026-02-15T11:00:42Z",
+     "title": "이나리 디렉터 Q&A",
+     "summary": "=====타임라인===== - 00:00 | 시작 - 00:29 | 이나리를 개발하며 어려웠던 점 - 01:26 | 이나리를 만들게 된 아이디어 - 02:27 | 이나리 이름의 의미 - 03:02 | 영향을 받은 매체 - 04:42 | 새로운 스킬이나…",
+     "url": "https://www.youtube.com/watch?v=L7A9eKwrCUk",
+     "thumbnail": "https://i1.ytimg.com/vi/L7A9eKwrCUk/hqdefault.jpg"
+    },
+    {
+     "id": "steam:1821922921817926",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-01-17T13:03:50Z",
+     "title": "Kickstarter Campaign & Steam Demo Information",
+     "summary": "Hello, this is 1HP STUDIO. The INARI Kickstarter campaign is currently live. Along with the launch, a playable demo version has been release…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1821922921817926"
+    },
+    {
+     "id": "youtube:4WKMqY1EzE0",
+     "source": "youtube",
+     "kind": "shorts",
+     "date": "2026-01-16T13:09:58Z",
+     "title": "#INARI",
+     "summary": "",
+     "url": "https://www.youtube.com/shorts/4WKMqY1EzE0",
+     "thumbnail": "https://i1.ytimg.com/vi/4WKMqY1EzE0/hqdefault.jpg"
+    },
+    {
+     "id": "youtube:yqddi0oLea4",
+     "source": "youtube",
+     "kind": "video",
+     "date": "2026-01-07T13:48:15Z",
+     "title": "INARI - Official Demo Trailer",
+     "summary": "Follow us on Kickstarter : https://www.kickstarter.com/projects/1hpstudio/inari Wishlist on Steam : https://store.steampowered.com/app/39106…",
+     "url": "https://www.youtube.com/watch?v=yqddi0oLea4",
+     "thumbnail": "https://i2.ytimg.com/vi/yqddi0oLea4/hqdefault.jpg"
+    },
+    {
+     "id": "youtube:eKfpsEsfEYI",
+     "source": "youtube",
+     "kind": "video",
+     "date": "2025-12-23T14:51:40Z",
+     "title": "INARI - Kickstarter pre-launch page is now live.",
+     "summary": "📢Kickstarter : https://www.kickstarter.com/projects/1hpstudio/inari 📢Discord : https://discord.gg/qMdyn5ud",
+     "url": "https://www.youtube.com/watch?v=eKfpsEsfEYI",
+     "thumbnail": "https://i2.ytimg.com/vi/eKfpsEsfEYI/hqdefault.jpg"
+    }
+   ],
+   "sources": {
+    "steam": {
+     "lastChecked": "2026-12-09T03:02:56Z",
+     "lastSuccess": "2026-12-09T03:02:56Z"
+    },
+    "steamNews": {
+     "lastChecked": "2026-12-09T03:02:56Z",
+     "lastSuccess": "2026-12-09T03:02:56Z"
+    },
+    "youtube": {
+     "lastChecked": "2026-12-09T03:02:56Z",
+     "lastSuccess": "2026-12-09T03:02:56Z"
+    }
+   },
+   "meta": {
+    "steam": {
+     "name": "INARI: The Seven Daughters",
+     "description": "INARI는 동양 스팀펑크 세계를 배경으로 한 수리검 액션 플랫포머입니다. 수리검과 순간 이동이 만들어 내는 초고속 전투. 단 하나의 목숨으로 다수의 적과 맞서는 긴장감. 천신의 명령을 받드는 집행자가 되어 일곱 공주를 처단하세요.",
+     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg?t=1796338737",
+     "genres": [
+      "액션",
+      "어드벤처",
+      "인디"
+     ],
+     "developers": [
+      "1HP STUDIO"
+     ],
+     "status": "출시 예정",
+     "releaseDate": null
+    }
+   },
+   "cache": {
+    "https://www.youtube.com/@1HPSTUDIO_Official": "UCSPr_yNZRdKVJkHSuL-ax7w"
+   },
+   "id": "steam-3910680",
+   "lastChecked": "2026-12-09T03:02:56Z",
+   "links": [
+    {
+     "type": "steam",
+     "url": "https://store.steampowered.com/app/3910680/INARI_The_Seven_Daughters/",
+     "appid": "3910680"
+    },
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/@1HPSTUDIO_Official"
+    }
+   ],
+   "name": "INARI: The Seven Daughters",
+   "description": "INARI는 동양 스팀펑크 세계를 배경으로 한 수리검 액션 플랫포머입니다. 수리검과 순간 이동이 만들어 내는 초고속 전투. 단 하나의 목숨으로 다수의 적과 맞서는 긴장감. 천신의 명령을 받드는 집행자가 되어 일곱 공주를 처단하세요.",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3910680/12a648597ce0949dde1435c5011c307ae7acb6f6/header.jpg?t=1796338737",
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "developers": [
+    "1HP STUDIO"
+   ],
+   "status": "출시 예정",
+   "releaseDate": null,
+   "archived": false
+  },
+  {
+   "logs": [
+    {
+     "id": "steam:1850460853001260",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-01T00:44:33Z",
+     "title": "The Neowsletter - November 2026",
+     "summary": "Just under the wire, it's the November Neowsletter!! This month has been a busy one, what with us releasing a huge beta patch with a brand n…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001260"
+    },
+    {
+     "id": "steam:1850460852987470",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-26T22:57:22Z",
+     "title": "Slay the Spire 2: For Your Consideration",
+     "summary": "It's awards season, Slayers, and the 2026 Steam Awards nominations are open! Throughout Slay the Spire 2 's development, before and after it…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852987470"
+    },
+    {
+     "id": "steam:1850460852979409",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-25T01:42:13Z",
+     "title": "Beta Patch Notes - v0.114.0",
+     "summary": "Thank you for all of your feedback over the past couple of weeks on our BIG beta patch! This beta patch is a mostly Fool-centric one, with l…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979409"
+    },
+    {
+     "id": "steam:1849458702691833",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-17T01:07:11Z",
+     "title": "Major Update #3 - v0.111.1",
+     "summary": "It's time, Slayers! The third major main branch update is finally here, bringing all of the content, art, balance changes, and bug fixes fro…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702691833"
+    },
+    {
+     "id": "steam:1849458702684653",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-14T20:59:18Z",
+     "title": "Beta Hotfix Patch Notes - v0.113.1",
+     "summary": "Hi folks, weekend Casey here, A small update for some quick fixes, some icons for Dread, and a translation update. No big changes, have a ni…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702684653"
+    },
+    {
+     "id": "steam:1849192144184507",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-11-12T20:30:16Z",
+     "title": "Beta Patch Notes - v0.113.0",
+     "summary": "At long last, the biggest (beta) patch yet is here!!! Reminder that this patch is exclusive to the beta branch of the game as we've got some…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144184507"
+    },
+    {
+     "id": "steam:1847920302236888",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-10-30T01:24:58Z",
+     "title": "The Neowsletter - October 2026",
+     "summary": "Happy Neowlloween, Slayers! Much like last month, this Neowsletter is coming in a little later than usual. But this time it's because we wan…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302236888"
+    },
+    {
+     "id": "steam:1844751498226173",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-09-25T23:35:41Z",
+     "title": "The Neowsletter - September 2026",
+     "summary": "Alright, this Neowsletter is coming in a little later than usual, but the team is back from our break! We visited the historied city of Barc…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498226173"
+    },
+    {
+     "id": "steam:1840944183781031",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-08-14T23:52:17Z",
+     "title": "The Neowsletter - August 2026",
+     "summary": "Hi Slayers, the August Neowsletter is here! The team has been hard at work on new content but it'll be at least a month until any of it hits…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183781031"
+    },
+    {
+     "id": "steam:1840944183778277",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-08-14T01:07:02Z",
+     "title": "Beta Patch Notes - v0.111.0",
+     "summary": "Time for another beta patch! Heads up that there won't be a patch on the 27th as our team is taking a break in the last week of August. As w…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1840944183778277"
+    },
+    {
+     "id": "steam:1839676055887004",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-07-31T03:26:13Z",
+     "title": "Beta Patch Notes - v0.110.0",
+     "summary": "Another beta patch just dropped! This one contains a host of balance changes and reworks. Notably, Mirage and Pillar of Creation have been r…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055887004"
+    },
+    {
+     "id": "steam:1839041357032587",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-07-25T18:42:05Z",
+     "title": "Beta Hotfix Patch Notes - v0.109.1",
+     "summary": "Got a tiny patch today with one important hotfix for players playing in Traditional Chinese! BUG FIXES: Synced corrected Traditional Chinese…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839041357032587"
+    },
+    {
+     "id": "steam:1838407329260598",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-07-17T19:54:36Z",
+     "title": "The Neowsletter - July 2026",
+     "summary": "The July Neowsletter is here, Slayers! Last month we bid farewell to the Doormaker, but you know what they say: when one door closes... a gi…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329260598"
+    },
+    {
+     "id": "steam:1838407329258348",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-07-17T02:55:20Z",
+     "title": "Beta Patch Notes - v0.109.0",
+     "summary": "Another beta patch is here, Slayers! This one brings a host of balance changes, bug fixes, and new Epoch art. We've also begun to translate…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1838407329258348"
+    },
+    {
+     "id": "steam:1836506165569491",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-07-03T03:26:13Z",
+     "title": "Beta Patch Notes - v0.108.0",
+     "summary": "For all you beta testers who have been chomping at the bit for a new patch to chew on... here it is! Today's beta patch brings a ton of fixe…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165569491"
+    }
+   ],
+   "sources": {
+    "steam": {
+     "lastChecked": "2026-12-09T03:02:56Z",
+     "lastSuccess": "2026-12-09T03:02:56Z"
+    },
+    "steamNews": {
+     "lastChecked": "2026-12-09T03:02:56Z",
+     "lastSuccess": "2026-12-09T03:02:56Z"
+    }
+   },
+   "meta": {
+    "steam": {
+     "name": "Slay the Spire 2",
+     "description": "로그라이크 덱 빌딩 게임의 상징이 돌아왔습니다! 슬레이 더 스파이어 2에서 독창적인 덱을 만들고, 괴이한 생명체들과 조우하며, 엄청난 힘을 가진 유물을 발견하세요.",
+     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+     "genres": [
+      "인디",
+      "전략"
+     ],
+     "developers": [
+      "Mega Crit"
+     ],
+     "status": "얼리 액세스",
+     "releaseDate": "2026-03-05"
+    }
+   },
+   "cache": {},
+   "id": "steam-2868840",
+   "lastChecked": "2026-12-09T03:02:56Z",
+   "links": [
+    {
+     "type": "steam",
+     "url": "https://store.steampowered.com/app/2868840/",
+     "appid": "2868840"
+    }
+   ],
+   "name": "Slay the Spire 2",
+   "description": "로그라이크 덱 빌딩 게임의 상징이 돌아왔습니다! 슬레이 더 스파이어 2에서 독창적인 덱을 만들고, 괴이한 생명체들과 조우하며, 엄청난 힘을 가진 유물을 발견하세요.",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1787169309",
+   "genres": [
+    "인디",
+    "전략"
+   ],
+   "developers": [
+    "Mega Crit"
+   ],
+   "status": "얼리 액세스",
+   "releaseDate": "2026-03-05",
+   "archived": false
+  },
   {
    "logs": [
     {
