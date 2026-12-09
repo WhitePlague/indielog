@@ -109,4 +109,4 @@
 - 무엇을: GAMES.GG Indie Fest(2027-02-22~03-01)와 itch.io의 2월 말 축제를 다음 행사 소스 후보와 Why Now의 근거로 적는다. 새 기능은 만들지 않고 기존 행사 파일 구조로 붙인다.
 - 왜: 의뢰인이 "indiegames에서 Steam Next Fest를 자신들이 하겠다고 선언했다"고 했다. 검색과 직접 확인으로는 games.gg(GAMES.GG)의 Indie Fest와 itch.io의 축제가 확인되었다. indiegames.gg 홈페이지에서는 축제 언급을 찾지 못했고, games.gg와 indiegames.gg가 같은 곳인지는 확인하지 못했다.
 - 대안: 기능으로 "축제 소개 화면"을 따로 만들기. 라인업이 공개된 뒤(2월 2일 예정) 정한다.
-- 비고: 의뢰인이 말한 곳이 games.gg인지 indiegames.gg인지는 확인 전이다.
+- 비고: games.gg는 인디 전용이 아닌 일반 게임 사이트이고 robots.txt가 `/api/`를 막고 있어 자동 수집하지 않는다. 의뢰인이 2026-12-09에 "소스는 indiegames.gg 그대로, games.gg는 행사 후보로만"으로 확정했다.
