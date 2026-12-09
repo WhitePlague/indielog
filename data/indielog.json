@@ -1,0 +1,107 @@
+{
+ "generatedAt": "2026-12-09T03:00:41Z",
+ "games": [
+  {
+   "logs": [
+    {
+     "id": "steam:1851095567591105",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-08T12:32:53Z",
+     "title": "Drunken Goddess Reflux is Out Now!",
+     "summary": "Drunken Goddess Reflux is live on Steam as of today. Thank you so much to everyone who's been looking forward to this. No need to overthink…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591105"
+    },
+    {
+     "id": "release",
+     "source": "indielog",
+     "kind": "release",
+     "date": "2026-12-08T00:00:00Z",
+     "title": "출시됨",
+     "summary": "",
+     "url": "https://store.steampowered.com/app/4150720/"
+    },
+    {
+     "id": "steam:1851095567571689",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-12-03T06:14:43Z",
+     "title": "Coming Soon! Collab with \"Yunyun Syndrome!? Rhythm Psychosis\" Begins!",
+     "summary": "Hi, this is WHO YOU (Fuyuki Hayashi). Drunken Goddess Reflux launches on December 8 at 9:30 PM (Japan time). To celebrate, we've added a fre…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567571689"
+    },
+    {
+     "id": "steam:1847286114036304",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-10-23T13:02:02Z",
+     "title": "Language Support Update — Now Available in 15 Languages",
+     "summary": "Hello, this is WHO YOU (Fuyuki Hayashi). Here is an announcement about added language support. We have added 12 new languages, so the interf…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114036304"
+    },
+    {
+     "id": "steam:1846651706680891",
+     "source": "steam",
+     "kind": "announcement",
+     "date": "2026-10-16T10:23:52Z",
+     "title": "Change to the Demo Release Plan for Drunken Goddess Reflux",
+     "summary": "We have decided to cancel the public release of the Drunken Goddess Reflux demo, originally scheduled for Monday, October 19, and will inste…",
+     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706680891"
+    }
+   ],
+   "sources": {
+    "steam": {
+     "lastChecked": "2026-12-09T03:00:39Z",
+     "lastSuccess": "2026-12-09T03:00:39Z"
+    },
+    "steamNews": {
+     "lastChecked": "2026-12-09T03:00:39Z",
+     "lastSuccess": "2026-12-09T03:00:39Z"
+    }
+   },
+   "meta": {
+    "steam": {
+     "name": "PUKEY GODDESS SHOT TRICK",
+     "description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+     "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+     "genres": [
+      "어드벤처",
+      "캐주얼",
+      "인디"
+     ],
+     "developers": [
+      "Alliance Arts",
+      "WHO YOU"
+     ],
+     "status": "출시됨",
+     "releaseDate": "2026-12-08"
+    }
+   },
+   "cache": {},
+   "id": "steam-4150720",
+   "lastChecked": "2026-12-09T03:00:39Z",
+   "links": [
+    {
+     "type": "steam",
+     "url": "https://store.steampowered.com/app/4150720/",
+     "appid": "4150720"
+    }
+   ],
+   "name": "PUKEY GODDESS SHOT TRICK",
+   "description": "당신을 죽이고 싶을 만큼 사랑하는 악마와 펼치는 러시안룰렛 음주 서바이벌! 영혼을 토하는 쪽은 과연... 악마일까, 당신일까? 취할수록 룰은 무너지고... 죽도록 황홀한 하룻밤을 마음껏 즐겨라!",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+   "genres": [
+    "어드벤처",
+    "캐주얼",
+    "인디"
+   ],
+   "developers": [
+    "Alliance Arts",
+    "WHO YOU"
+   ],
+   "status": "출시됨",
+   "releaseDate": "2026-12-08",
+   "archived": true
+  }
+ ]
+}
