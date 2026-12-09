@@ -220,7 +220,7 @@ def style_guide():
     palette = [("배경", "#0f1115"), ("카드 바탕", "#181b22"), ("테두리", "#2a2f3a"), ("본문 글자", "#e6e8ee"),
                ("보조 글자", "#9aa3b2"), ("강조색", "#5aa9ff")]
     parts = [rect(0, 0, WIDTH, 440, fill="#0f1115", stroke="#2a2f3a", rx=8),
-             text(24, 34, "화면 스타일 (초기 안)", 15, "#e6e8ee", bold=True)]
+             text(24, 34, "화면 스타일", 15, "#e6e8ee", bold=True)]
     for index, (name, color) in enumerate(palette):
         x = 24 + index * 120
         parts += [rect(x, 52, 104, 44, fill=color, stroke="#4a5160", rx=6),
