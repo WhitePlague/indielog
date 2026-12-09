@@ -158,9 +158,56 @@ def timeline():
     return frame(470, "".join(parts))
 
 
+def style_guide():
+    """어두운 화면의 색, 글자 크기, 카드 한 장 견본."""
+    palette = [("배경", "#0f1115"), ("카드 바탕", "#181b22"), ("테두리", "#2a2f3a"), ("본문 글자", "#e6e8ee"),
+               ("보조 글자", "#9aa3b2"), ("강조색", "#5aa9ff")]
+    parts = [rect(0, 0, WIDTH, 440, fill="#0f1115", stroke="#2a2f3a", rx=8),
+             text(24, 34, "화면 스타일 (초기 안)", 15, "#e6e8ee", bold=True)]
+    for index, (name, color) in enumerate(palette):
+        x = 24 + index * 120
+        parts += [rect(x, 52, 104, 44, fill=color, stroke="#4a5160", rx=6),
+                  text(x, 114, name, 11, "#e6e8ee"), text(x, 129, color, 10, "#9aa3b2")]
+    badges = [("출시 예정", "#f2c94c"), ("얼리 액세스", "#6fcf97"), ("제작 중", "#c4c9d4"), ("출시 여부 미확인", "#9aa3b2")]
+    parts.append(text(24, 168, "상태 배지: 글자와 색을 함께 쓴다 (색만으로 구분하지 않는다)", 11, "#9aa3b2"))
+    x = 24
+    for label, color in badges:
+        width = 28 + len(label) * 12
+        parts += [rect(x, 178, width, 22, fill="#181b22", stroke=color, rx=11),
+                  text(x + width / 2, 193, label, 11, color, anchor="middle")]
+        x += width + 10
+    parts += [text(24, 232, "글자", 11, "#9aa3b2"),
+              text(24, 256, "게임 이름 18px 굵게", 18, "#e6e8ee", bold=True),
+              text(24, 280, "소개 · 본문 14px", 14, "#e6e8ee"),
+              text(24, 300, "보조 정보(날짜, 소스) 12px", 12, "#9aa3b2"),
+              text(24, 330, "글꼴: 맑은 고딕, Apple SD Gothic Neo, 그 밖의 기본 한글 글꼴", 11, "#9aa3b2"),
+              text(24, 348, "간격: 카드 사이 16px, 카드 안쪽 12px, 모서리 8px", 11, "#9aa3b2")]
+    cx, cy = 452, 150
+    parts += [rect(cx, cy, 296, 270, fill="#181b22", stroke="#2a2f3a", rx=8),
+              picture(cx + 1, cy + 1, 294, 150, "스크린샷 16:9").replace("#d0d7de", "#232833").replace("#afb8c1", "#3a4150").replace(MUTED, "#9aa3b2"),
+              rect(cx + 10, cy + 10, 74, 20, fill="#0f1115", stroke="#5aa9ff", rx=10),
+              text(cx + 47, cy + 24, "새로 올라옴", 10, "#5aa9ff", bold=True, anchor="middle"),
+              text(cx + 12, cy + 176, "게임 이름", 18, "#e6e8ee", bold=True),
+              text(cx + 12, cy + 196, "소개 첫 줄이 여기에 들어갑니다", 12, "#e6e8ee"),
+              rect(cx + 12, cy + 208, 70, 20, fill="#181b22", stroke="#f2c94c", rx=10),
+              text(cx + 47, cy + 222, "출시 예정", 10, "#f2c94c", anchor="middle"),
+              text(cx + 92, cy + 222, "2027년 3월 5일", 11, "#9aa3b2"),
+              rect(cx + 12, cy + 238, 100, 24, fill="#5aa9ff", stroke="#5aa9ff", rx=4),
+              text(cx + 62, cy + 254, "★ 팔로우 중", 11, "#0f1115", bold=True, anchor="middle"),
+              rect(cx + 120, cy + 238, 80, 24, fill="none", stroke="#4a5160", rx=4),
+              text(cx + 160, cy + 254, "✕ 숨기기", 11, "#9aa3b2", anchor="middle"),
+              text(cx, cy - 10, "카드 견본", 11, "#9aa3b2")]
+    return frame_dark(440, "".join(parts))
+
+
+def frame_dark(height, body):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" '
+            f'height="{height}" font-family="{FONT}">' + body + "</svg>")
+
+
 def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    for name, build in (("discover", discover), ("detail", detail), ("timeline", timeline)):
+    for name, build in (("discover", discover), ("detail", detail), ("timeline", timeline), ("style", style_guide)):
         (OUTPUT / f"{name}.svg").write_text(build(), encoding="utf-8")
         print(f"만들었습니다: {name}.svg")
 
