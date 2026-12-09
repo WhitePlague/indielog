@@ -158,6 +158,63 @@ def timeline():
     return frame(470, "".join(parts))
 
 
+ARROW_DEFS = ('<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">'
+              f'<path d="M0 0 L8 4 L0 8 z" fill="{LINE}"/></marker></defs>')
+
+
+def arrow(x1, y1, x2, y2):
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{LINE}" stroke-width="1.5" marker-end="url(#arr)"/>'
+
+
+def box(x, y, w, h, lines, fill=FILL, bold_first=True):
+    parts = [rect(x, y, w, h, fill=fill, rx=6)]
+    top = y + h / 2 - (len(lines) - 1) * 8 + 4
+    for index, line in enumerate(lines):
+        bold = bold_first and index == 0
+        parts.append(text(x + w / 2, top + index * 16, line, 12 if bold else 10, TEXT if bold else MUTED, bold=bold, anchor="middle"))
+    return "".join(parts)
+
+
+def architecture():
+    parts = [ARROW_DEFS, text(20, 26, "구조: 수집은 하루 1번, 화면은 결과 파일 하나만 읽는다", 13, bold=True)]
+    sources = [("행사 전시작", "손으로 적은 파일"), ("Steam 찜 순위", "인디 1~300위"),
+               ("indiegames.gg", "공개 API"), ("직접 추가", "games.json")]
+    for index, (name, note) in enumerate(sources):
+        y = 46 + index * 62
+        parts.append(box(20, y, 150, 50, [name, note]))
+        parts.append(arrow(170, y + 25, 232, 140))
+    parts += [box(232, 86, 180, 110, ["수집 스크립트", "Python, GitHub Actions", "하루 1회 자동 실행"], fill=NEW),
+              box(232, 250, 180, 50, ["Steam · itch.io", "게임 정보와 소식을 받음"]),
+              arrow(322, 250, 322, 198),
+              box(452, 100, 130, 82, ["결과 파일", "data/indielog.json"]),
+              arrow(412, 141, 450, 141),
+              box(622, 100, 120, 82, ["정적 페이지", "GitHub Pages"], fill=NEW),
+              arrow(582, 141, 620, 141),
+              box(622, 250, 120, 50, ["브라우저 저장", "팔로우·숨김·확인"]),
+              arrow(682, 184, 682, 248),
+              text(452, 222, "페이지는 이 파일만 읽고", 10, MUTED), text(452, 238, "다른 서버를 부르지 않는다", 10, MUTED)]
+    return frame(320, "".join(parts))
+
+
+def user_flow():
+    parts = [ARROW_DEFS, text(20, 26, "핵심 여정: 열어서 모르던 게임을 보고 팔로우하기까지", 13, bold=True),
+             f'<rect x="12" y="40" width="470" height="96" rx="8" fill="none" stroke="{ACCENT}" stroke-dasharray="5 4"/>',
+             text(20, 56, "핵심 여정 (CUJ)", 10, ACCENT, bold=True)]
+    main = [("1 열기", "발견 화면이 뜬다"), ("2 훑기", "스크린샷·소개·상태"), ("3 팔로우", "카드에서 바로"),
+            ("4 소식 보기", "타임라인"), ("5 출시 확인", "정식 출시 소식")]
+    xs = [20, 168, 316, 484, 632]
+    for (name, note), x in zip(main, xs):
+        parts.append(box(x, 66, 108, 56, [name, note], fill=NEW if x < 484 else FILL))
+    for left, right in zip(xs, xs[1:]):
+        parts.append(arrow(left + 108, 94, right - 2, 94))
+    parts += [box(120, 170, 130, 44, ["상세 보기 (선택)", "스크린샷 · 소개 · 바로가기"]),
+              arrow(222, 124, 190, 168),
+              box(274, 170, 130, 44, ["숨기기", "관심 없음, 5초 되돌리기"]),
+              arrow(236, 124, 300, 168),
+              text(20, 262, "처음 여는 날은 새 게임 표시가 0개이고, 이후에는 새로 들어온 게임에 \"새로 올라옴\"이 붙는다.", 11, MUTED)]
+    return frame(280, "".join(parts))
+
+
 def style_guide():
     """어두운 화면의 색, 글자 크기, 카드 한 장 견본."""
     palette = [("배경", "#0f1115"), ("카드 바탕", "#181b22"), ("테두리", "#2a2f3a"), ("본문 글자", "#e6e8ee"),
@@ -207,7 +264,7 @@ def frame_dark(height, body):
 
 def main():
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    for name, build in (("discover", discover), ("detail", detail), ("timeline", timeline), ("style", style_guide)):
+    for name, build in (("discover", discover), ("detail", detail), ("timeline", timeline), ("style", style_guide), ("architecture", architecture), ("user_flow", user_flow)):
         (OUTPUT / f"{name}.svg").write_text(build(), encoding="utf-8")
         print(f"만들었습니다: {name}.svg")
 
